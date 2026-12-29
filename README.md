@@ -5,4 +5,4 @@ Hi, I am Mehmet. I am an AI engineer in Ankara, working on machine learning and 
 - MSc student in Information Systems at METU, thesis in progress.
 - Building WellWatch, a fault-triage demo on the public Petrobras 3W dataset.
 
-Site: [muygur.github.io](https://muygur.github.io) · [LinkedIn](https://www.linkedin.com/in/mehmet-uygur-a68b2a108) · [CV](https://muygur.github.io/Mehmet_Uygur_CV.pdf)
+Site: [muygur.github.io](https://muygur.github.io) · [LinkedIn](https://www.linkedin.com/in/mehmet-uygur-a68b2a108)
